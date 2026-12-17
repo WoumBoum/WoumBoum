@@ -1,12 +1,12 @@
-### Salut
+### Hi there
 
-Je suis étudiant et je développe **[Syllo Edu](https://syllo-edu.app)**, un lecteur PDF avec un tuteur IA vocal
-pour réviser ses cours :
+I'm a student building **[Syllo Edu](https://syllo-edu.app)**, a PDF reader with a voice AI tutor
+for studying your course material:
 
-- **Q** : tu poses ta question à voix haute, sans quitter ton PDF ; la réponse arrive au-dessus de ta page.
-- **Couper la parole** : un mot de la réponse te bloque, tu creuses, puis il reprend où tu l'avais coupé.
-- **R** : il te lit un passage à voix haute, formules de maths comprises, dites en français comme par un prof.
+- **Q**: ask your question out loud without leaving your PDF; the answer appears right above your page.
+- **Interrupt it**: if a word in the answer stumps you, dig into it, then it picks up right where you cut it off.
+- **R**: it reads a passage aloud to you, math formulas included, spoken naturally the way a teacher would say them.
 
-🌐 [syllo-edu.app](https://syllo-edu.app) · 📚 [Guides pour réviser](https://syllo-edu.app/guides) ·
-💾 [Versions à installer](https://github.com/WoumBoum/syllo-versions) ·
+🌐 [syllo-edu.app](https://syllo-edu.app) · 📚 [Study guides](https://syllo-edu.app/guides) ·
+💾 [Downloads](https://github.com/WoumBoum/syllo-versions) ·
 📱 [Instagram](https://www.instagram.com/syllo_edu/) · [TikTok](https://www.tiktok.com/@syllo_edu) · [YouTube](https://www.youtube.com/@syllo_edu)
