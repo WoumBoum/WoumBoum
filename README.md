@@ -1,4 +1,4 @@
-### Salut 👋
+### Salut
 
 Je suis étudiant et je développe **[Syllo Edu](https://syllo-edu.app)**, un lecteur PDF avec un tuteur IA vocal
 pour réviser ses cours :
